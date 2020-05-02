@@ -1,8 +1,9 @@
 Homepoint comes pre-compiled in 2 different versions.<br/>
 One for [M5Stack](https://m5stack.com) and one based on the [ArduiTouch](https://www.hwhardsoft.de/english/webshop/arduitouch/) Project.
 
-The ArduiTouch version is considered to be the "Generic" version, based on the [AZ-Delivery NodeMCU ESP32](https://www.az-delivery.de/en/products/esp32-developmentboard).<br/>
-It is using the following PINs:
+The ArduiTouch version is considered to be the "**Generic**" version for all ESP32 boards.<br>
+It was tested with the [AZ-Delivery NodeMCU ESP32](https://www.az-delivery.de/en/products/esp32-developmentboard).<br/><br/>
+This version is using the following PINs:
 
 |   TYPE    | PIN |
 |-----------|-----|
