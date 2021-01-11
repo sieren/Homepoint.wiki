@@ -1,6 +1,6 @@
 # :house: Build
 
-Homepoint was created using the [ESP-IDF SDK](https://github.com/espressif/esp-idf) v4.0.
+Homepoint is currently using [ESP-IDF SDK](https://github.com/espressif/esp-idf) v4.0.2
 
 Please follow the steps in the [ESP-IDF documentation](https://docs.espressif.com/projects/esp-idf/en/v4.0/) to setup your toolchain.<br/>
 Install the tools listed in the [prerequisites](https://docs.espressif.com/projects/esp-idf/en/v4.0/get-started/linux-setup.html) before following the steps below.
@@ -10,7 +10,7 @@ Setting up ESP-IDF from Git (optional):
 ```
 $ mkdir ~/esp
 $ cd ~/esp
-$ git clone -b v4.0 --recursive https://github.com/espressif/esp-idf.git
+$ git clone -b v4.0.2 --recursive https://github.com/espressif/esp-idf.git
 $ cd esp-idf
 $ ./install.sh
 $ . ~/esp/esp-idf/export.sh
